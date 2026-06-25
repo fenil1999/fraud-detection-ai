@@ -1,12 +1,14 @@
 # AI Fraud Detection System
 
 ## Features
-
-- Fraud detection using XGBoost
+Machine learning fraud detection system built using:
 - Autoencoder anomaly detection
-- FastAPI deployment
-- Real-time prediction API
+- Python
+- XGBoost
+- FastAPI
+- Scikit-learn
 
 ## Run
 
+```bash
 uvicorn api.main:app --reload
